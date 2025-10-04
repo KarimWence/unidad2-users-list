@@ -1,0 +1,154 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #e9ecef;
+  color: #212529;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.container h1 {
+  text-align: center;
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #2e2e2e;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #198754;
+  display: inline-block;
+  padding-bottom: 0.25rem;
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+form input {
+  flex: 1;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  background: #f8f9fa;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+form input:focus {
+  outline: none;
+  background: #fff;
+  border-color: #198754;
+}
+
+form button {
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  background: #198754;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.25s;
+}
+
+form button:hover {
+  background: #157347;
+}
+
+.container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #dee2e6;
+}
+
+.container ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #dee2e6;
+  transition: background 0.15s;
+}
+
+.container ul li:hover {
+  background: #f8f9fa;
+}
+
+.container ul li span {
+  font-size: 0.95rem;
+  color: #343a40;
+}
+
+.container ul li div {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.container ul li button {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.container ul li button:active {
+  transform: scale(0.96);
+}
+
+.container ul li button:first-child {
+  background: #ffc107;
+  color: #212529;
+}
+
+.container ul li button:first-child:hover {
+  background: #e0a800;
+}
+
+.container ul li button:last-child {
+  background: #dc3545;
+  color: #fff;
+}
+
+.container ul li button:last-child:hover {
+  background: #bb2d3b;
+}
+
+@media (max-width: 500px) {
+  form {
+    flex-direction: column;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  .container ul li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .container ul li div {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
